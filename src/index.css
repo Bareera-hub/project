@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-rgb: 243, 244, 246;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-rgb: 17, 24, 39;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+}
+
+@keyframes rainbow-light {
+  0% {
+    background: linear-gradient(45deg, #ff0000, #ff9900, #33cc33, #00ccff, #6600cc, #ff00ff, #ff6666);
+    background-size: 400%;
+  }
+  50% {
+    background: linear-gradient(45deg, #ff6666, #ff0000, #ff9900, #33cc33, #00ccff, #6600cc, #ff00ff);
+    background-size: 400%;
+  }
+  100% {
+    background: linear-gradient(45deg, #ff00ff, #ff6666, #ff0000, #ff9900, #33cc33, #00ccff, #6600cc);
+    background-size: 400%;
+  }
+}
+
+@keyframes rainbow-dark {
+  0% {
+    background: linear-gradient(45deg, #990000, #cc6600, #006600, #006699, #330066, #990099, #cc3333);
+    background-size: 400%;
+  }
+  50% {
+    background: linear-gradient(45deg, #cc3333, #990000, #cc6600, #006600, #006699, #330066, #990099);
+    background-size: 400%;
+  }
+  100% {
+    background: linear-gradient(45deg, #990099, #cc3333, #990000, #cc6600, #006600, #006699, #330066);
+    background-size: 400%;
+  }
+}
+
+@keyframes rainbow-nav-light {
+  0% {
+    background: linear-gradient(90deg, #ff0000, #ff9900, #33cc33, #00ccff, #6600cc);
+    background-size: 400%;
+  }
+  50% {
+    background: linear-gradient(90deg, #6600cc, #ff0000, #ff9900, #33cc33, #00ccff);
+    background-size: 400%;
+  }
+  100% {
+    background: linear-gradient(90deg, #00ccff, #6600cc, #ff0000, #ff9900, #33cc33);
+    background-size: 400%;
+  }
+}
+
+@keyframes rainbow-nav-dark {
+  0% {
+    background: linear-gradient(90deg, #990000, #cc6600, #006600, #006699, #330066);
+    background-size: 400%;
+  }
+  50% {
+    background: linear-gradient(90deg, #330066, #990000, #cc6600, #006600, #006699);
+    background-size: 400%;
+  }
+  100% {
+    background: linear-gradient(90deg, #006699, #330066, #990000, #cc6600, #006600);
+    background-size: 400%;
+  }
+}
+
+.bg-rainbow-light {
+  animation: rainbow-light 20s ease infinite;
+}
+
+.bg-rainbow-dark {
+  animation: rainbow-dark 20s ease infinite;
+}
+
+.bg-rainbow-nav-light {
+  animation: rainbow-nav-light 15s ease infinite;
+}
+
+.bg-rainbow-nav-dark {
+  animation: rainbow-nav-dark 15s ease infinite;
+}
